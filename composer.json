@@ -1,0 +1,49 @@
+{
+    "version": "1.0",
+    "name": "netojose/laravel-log-viewer",
+    "description": "A Laravel package for viewing and managing application log files.",
+    "type": "library",
+    "keywords": [
+        "laravel",
+        "log",
+        "log-viewer",
+        "logs"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Jose Neto",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "laravel/framework": "^11.0 || ^12.0 || ^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0",
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Netojose\\LaravelLogViewer\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Netojose\\LaravelLogViewer\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Netojose\\LaravelLogViewer\\LogViewerServiceProvider"
+            ],
+            "aliases": {
+                "LogViewer": "Netojose\\LaravelLogViewer\\Facades\\LogViewer"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
